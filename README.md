@@ -337,14 +337,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 **Musango Express Team** - [support@musangoexpress.com](mailto:support@musangoexpress.com)
 
-**Sani Chafah** - [prsan@nebulancesystems.com](mailto:prsan@nebulancesystems.com)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sani-chafah/)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?logo=github&logoColor=white)](https://github.com/CHAFAH)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-green?logo=react&logoColor=white)](https://sani-chafah.com)
-
-**Project Link:** [https://github.com/CHAFAH/musango-app](https://github.com/CHAFAH/musango-app)
-
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fafungndeh/)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?logo=github&logoColor=white)](https://github.com/sheenandeh)
 ---
 
 **⭐ Star this repo if you found it useful!**
